@@ -1,0 +1,21 @@
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.dragging {
+    opacity: 0.5;
+    transform: scale(0.98);
+}
+
+.drag-over {
+    background-color: rgba(99, 102, 241, 0.08) !important;
+    border: 2px dashed #6366f1 !important;
+}
+
+/* Hide mobile buttons on desktop */
+@media (min-width: 1024px) {
+    .mobile-actions {
+        display: none;
+    }
+}
